@@ -14,7 +14,7 @@ SPU=Standard Product Unit（标准化产品单元），SPU一般可以理解为�
 
 ## 商品（Commodity / Goods）
 在市场上进行交易的产品就是商品，因为商品会进行交易，所以有库存、价格的概念。一个产品有多个商品。如下面的两个URL，它们是小米5这个产品的两个不同商家卖的商品。  
-https://detail.tmall.com/item.htm?id=527303031972
+https://detail.tmall.com/item.htm?id=527303031972  
 https://detail.tmall.com/item.htm?id=527289179092
 
 ## 规格（Specification）
@@ -22,6 +22,6 @@ https://detail.tmall.com/item.htm?id=527289179092
 
 ## SKU（单品）
 SKU=Stock Keeping Uint（库存量单位），SKU是从库存的角度去定义和理解的，为库存进出计量的基本单元。上面提到，一个商品可以有多个规格，而不同规格的商品的库存数是不同的，价格也不同。所以，一个商品的某个具体规格再配上该规格的价格、库存数，就是我们常说的SKU了。下面3个URL，都对应同一个T桖商品，商品ID相同，但是规格不同，即SKU ID不同：  
-https://detail.tmall.com/item.htm?id=525934069862&skuId=3130562987822
-https://detail.tmall.com/item.htm?id=525934069862&skuId=3130562987824
-https://detail.tmall.com/item.htm?id=525934069862&skuId=3130562987816
+https://detail.tmall.com/item.htm?id=525934069862&skuId=3130562987822  
+https://detail.tmall.com/item.htm?id=525934069862&skuId=3130562987824  
+https://detail.tmall.com/item.htm?id=525934069862&skuId=3130562987816  
